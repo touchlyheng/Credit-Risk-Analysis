@@ -1,0 +1,11 @@
+# Python 3.11 or 3.12. Install in ml_credit_risk_project (not base).
+# NumPy 1.26 avoids the NumPy 2 ABI compatibility issue previously encountered.
+numpy==1.26.4
+pandas==2.2.3
+matplotlib==3.10.8
+seaborn==0.13.2
+scikit-learn==1.8.0
+joblib==1.5.3
+streamlit==1.50.0
+pyarrow==19.0.1
+ipykernel>=6.29,<8

@@ -1,0 +1,23 @@
+{
+  "model_name": "Gradient Boosting",
+  "threshold": 0.45,
+  "selection_metric": "Default-class validation F1; tie-break recall then ROC-AUC",
+  "features": [
+    "Age",
+    "Income",
+    "Emp_length",
+    "Amount",
+    "Rate",
+    "Percent_income",
+    "Cred_length",
+    "Home",
+    "Intent",
+    "Default"
+  ],
+  "python": "3.12.16",
+  "sklearn": "1.8.0",
+  "numpy": "1.26.4",
+  "pandas": "2.2.3",
+  "joblib": "1.5.3",
+  "prediction_context": "Academic prototype; proposed interest rate and previous credit history available"
+}

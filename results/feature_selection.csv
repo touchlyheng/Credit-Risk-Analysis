@@ -1,0 +1,11 @@
+Input feature,Why we keep it
+Age,Check whether risk varies across age groups. Review fairness before any real use.
+Income,Shows annual earnings available to support repayment.
+Emp_length,Shows how long the borrower has worked.
+Amount,Shows the size of the loan in dollars.
+Rate,A higher quoted rate can increase borrowing costs. Use only if known in advance.
+Percent_income,Compares the loan size with annual income (Amount / Income).
+Cred_length,Shows how many years of credit history are available.
+Home,Renters and owners may have different housing costs.
+Intent,Lets us compare loans for different purposes.
+Default,Shows a previous default known before this loan.
